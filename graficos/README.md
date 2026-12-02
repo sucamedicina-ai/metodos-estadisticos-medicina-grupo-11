@@ -1,18 +1,19 @@
-# Gráficos estadísticos
+## Temas de investigación
 
-Esta carpeta servirá para guardar los gráficos elaborados en RStudio para facilitar la comprensión de los resultados.
+- Diabetes mellitus.
+- Cáncer de mama.
 
-## Tipos de gráficos
+## Gráficos que se incorporarán
 
 - Gráficos de barras.
 - Histogramas.
-- Gráficos circulares.
 - Diagramas de cajas.
-- Diagramas de dispersión.
+- Gráficos de distribución de datos.
 
-## Temas de investigación
+## Objetivo
 
-- Complicaciones del pie diabético.
-- Cáncer de mama.
+Representar visualmente los datos para facilitar la interpretación de los resultados estadísticos.
 
-Los gráficos permitirán representar e interpretar los datos de cada investigación.
+## Estado
+
+Pendiente de elaboración de los gráficos en RStudio.
