@@ -18,7 +18,7 @@ Aplicar los métodos estadísticos aprendidos durante el curso a diferentes prob
 
 ## Temas de investigación
 
-- Complicaciones del pie diabético.
+- Diabetes mellitus.
 - Cáncer de mama.
 
 ## Estructura del repositorio
