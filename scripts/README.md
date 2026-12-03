@@ -1,27 +1,49 @@
-# Scripts de análisis estadístico
+# Scripts de análisis estadístico de diabetes mellitus
 
-Esta carpeta contiene los archivos del curso que servirán como guía para realizar el análisis estadístico en RStudio.
+Esta carpeta está destinada a almacenar los códigos de programación utilizados para el análisis estadístico de la investigación sobre diabetes mellitus.
 
-## Scripts incorporados
+## Tema de investigación
 
-- Semana 4: Estadística descriptiva y resumen de datos.
-- Semana 5: Visualización de datos.
+Diabetes mellitus.
+
+## Base de datos
+
+- Archivo: s04_diabetes.csv.
+- Fuente: Repositorio del docente.
+
+## Variables de estudio
+
+- Edad.
+- Glucosa.
+- Presión sanguínea.
+- Insulina.
+- Índice de masa corporal.
+- Presencia o ausencia de diabetes mellitus.
 
 ## Procedimientos estadísticos
 
+- Importación de la base de datos.
+- Organización y revisión de las variables.
+- Estadística descriptiva.
+- Tablas de frecuencia.
 - Media, mediana y moda.
 - Desviación estándar.
-- Tablas de frecuencia.
-- Gráficos estadísticos.
+- Elaboración de gráficos estadísticos.
 
-## Temas de investigación
+## Objetivo
 
-- Diabetes mellitus.
-- Cáncer de mama.
+Analizar las características de la población estudiada y explorar la relación entre las variables de estudio y la presencia de diabetes mellitus.
 
-## Fuente
+## Herramientas
 
-Repositorio del docente: Basic_Stat_Methods.
-Autor: Kevin J. Paez.
+- RStudio.
+- Quarto.
+- GitHub.
 
-Los scripts originales servirán como guía para desarrollar nuestros análisis estadísticos.
+## Fuente de referencia
+
+Repositorio Basic_Stat_Methods del docente Kevin J. Paez.
+
+## Estado del análisis
+
+Pendiente de ejecución e interpretación de los resultados estadísticos.
