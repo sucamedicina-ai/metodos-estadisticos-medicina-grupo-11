@@ -1,54 +1,15 @@
-# Documentos de investigación sobre diabetes mellitus
-
-Esta carpeta servirá para almacenar los documentos académicos elaborados durante el desarrollo de la investigación sobre diabetes mellitus.
-
-## Tema de investigación
-
-Diabetes mellitus.
-
-## Base de datos
-
-- Archivo: s04_diabetes.csv.
-- Fuente: Repositorio del docente.
-
-## Documentos que se incorporarán
-
-- Protocolo de investigación.
-- Introducción.
-- Planteamiento del problema.
-- Justificación.
-- Objetivo general.
-- Objetivos específicos.
-- Marco teórico.
-- Metodología.
-- Análisis estadístico.
-- Interpretación de los resultados.
-- Discusión.
-- Conclusiones.
-- Referencia bibliográfica.
-- Informe final de investigación.
-
 ## Fuente de información científica
 
-- Un artículo científico sobre diabetes mellitus obtenido de PubMed.
-- Material académico proporcionado por el docente.
+Artículo científico seleccionado de PubMed:
 
-## Video explicativo
+Predicting Type 2 Diabetes Using Logistic Regression and Machine Learning Approaches.
 
-Se incorporará el enlace del video de exposición, en el cual se explicará el desarrollo de la investigación, la organización del repositorio en GitHub, el análisis estadístico en RStudio y la interpretación de los resultados obtenidos.
+[Consultar artículo científico en PubMed](https://pubmed.ncbi.nlm.nih.gov/34299797/)
 
-## Herramientas utilizadas
+## Video educativo sobre diabetes mellitus
 
-- GitHub.
-- RStudio.
-- Quarto.
-- Microsoft Word.
-- PubMed.
+¿Qué es la diabetes tipo 2 y los factores de riesgo?
 
-## Finalidad
+Fuente: Cruz Roja Mexicana.
 
-Organizar y documentar el desarrollo de la investigación sobre diabetes mellitus, aplicando los conocimientos adquiridos durante el curso de Sistematización y Métodos Estadísticos.
-
-## Estado de la investigación
-
-En proceso de desarrollo.
+[Ver video educativo en YouTube](https://www.youtube.com/watch?v=DX7cUzigxWs)
