@@ -1,6 +1,6 @@
 # Scripts de análisis estadístico de diabetes mellitus
 
-Esta carpeta está destinada a almacenar los códigos de programación utilizados para el análisis estadístico de la investigación sobre diabetes mellitus.
+Esta carpeta contiene el código de programación que servirá como guía para realizar el análisis estadístico de la investigación sobre diabetes mellitus.
 
 ## Tema de investigación
 
@@ -9,7 +9,14 @@ Diabetes mellitus.
 ## Base de datos
 
 - Archivo: s04_diabetes.csv.
+- Ubicación: data/s04_diabetes.csv.
 - Fuente: Repositorio del docente.
+
+## Script de referencia
+
+- Archivo: 04_est_descript_resumen.qmd.
+- Autor original: Kevin J. Paez.
+- Formato: Quarto (.qmd).
 
 ## Variables de estudio
 
@@ -23,16 +30,18 @@ Diabetes mellitus.
 ## Procedimientos estadísticos
 
 - Importación de la base de datos.
-- Organización y revisión de las variables.
+- Revisión de las variables.
+- Identificación de valores faltantes.
 - Estadística descriptiva.
 - Tablas de frecuencia.
-- Media, mediana y moda.
+- Media y mediana.
 - Desviación estándar.
+- Rango intercuartílico.
 - Elaboración de gráficos estadísticos.
 
 ## Objetivo
 
-Analizar las características de la población estudiada y explorar la relación entre las variables de estudio y la presencia de diabetes mellitus.
+Describir las características clínicas y metabólicas de la población estudiada mediante la aplicación de métodos estadísticos descriptivos.
 
 ## Herramientas
 
@@ -44,6 +53,4 @@ Analizar las características de la población estudiada y explorar la relación
 
 Repositorio Basic_Stat_Methods del docente Kevin J. Paez.
 
-## Estado del análisis
-
-Pendiente de ejecución e interpretación de los resultados estadísticos.
+Se conservará la autoría del código original del docente y se utilizará como referencia para desarrollar el análisis estadístico de diabetes mellitus.
