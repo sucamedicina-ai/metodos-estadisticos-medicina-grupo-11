@@ -1,25 +1,50 @@
-# Documentos de investigación
+# Documentos de investigación sobre diabetes mellitus
 
-Esta carpeta servirá para guardar los informes y documentos elaborados durante el desarrollo del proyecto de investigación.
+Esta carpeta servirá para almacenar los documentos académicos y científicos elaborados durante el desarrollo de la investigación sobre diabetes mellitus.
 
-## Temas de investigación
+## Tema de investigación
 
-- Diabetes mellitus.
-- Cáncer de mama.
+Diabetes mellitus.
+
+## Base de datos
+
+- Archivo: s04_diabetes.csv.
+- Fuente: Repositorio del docente.
 
 ## Documentos que se incorporarán
 
-- Protocolos de investigación.
-- Informes de análisis estadístico.
+- Protocolo de investigación.
+- Introducción.
+- Planteamiento del problema.
+- Justificación.
+- Objetivo general.
+- Objetivos específicos.
+- Marco teórico.
+- Metodología.
+- Análisis estadístico.
 - Interpretación de los resultados.
+- Discusión.
 - Conclusiones.
-- Referencias bibliográficas de PubMed.
-- Informe final.
+- Referencias bibliográficas.
+- Informe final de investigación.
 
-## Objetivo
+## Fuentes de información
 
-Organizar la documentación científica y académica que sustenta los análisis estadísticos realizados.
+- PubMed.
+- Artículos científicos sobre diabetes mellitus.
+- Repositorio del docente.
 
-## Estado
+## Herramientas utilizadas
 
-En desarrollo.
+- GitHub.
+- RStudio.
+- Quarto.
+- Microsoft Word.
+
+## Finalidad
+
+Organizar y documentar el desarrollo de la investigación sobre diabetes mellitus, aplicando los conocimientos adquiridos durante el curso de Sistematización y Métodos Estadísticos.
+
+## Estado de la investigación
+
+En proceso de desarrollo.
