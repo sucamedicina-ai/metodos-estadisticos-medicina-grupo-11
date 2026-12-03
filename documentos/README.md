@@ -1,6 +1,6 @@
 # Documentos de investigación sobre diabetes mellitus
 
-Esta carpeta servirá para almacenar los documentos académicos y científicos elaborados durante el desarrollo de la investigación sobre diabetes mellitus.
+Esta carpeta servirá para almacenar los documentos académicos elaborados durante el desarrollo de la investigación sobre diabetes mellitus.
 
 ## Tema de investigación
 
@@ -25,14 +25,17 @@ Diabetes mellitus.
 - Interpretación de los resultados.
 - Discusión.
 - Conclusiones.
-- Referencias bibliográficas.
+- Referencia bibliográfica.
 - Informe final de investigación.
 
-## Fuentes de información
+## Fuente de información científica
 
-- PubMed.
-- Artículos científicos sobre diabetes mellitus.
-- Repositorio del docente.
+- Un artículo científico sobre diabetes mellitus obtenido de PubMed.
+- Material académico proporcionado por el docente.
+
+## Video explicativo
+
+Se incorporará el enlace del video de exposición, en el cual se explicará el desarrollo de la investigación, la organización del repositorio en GitHub, el análisis estadístico en RStudio y la interpretación de los resultados obtenidos.
 
 ## Herramientas utilizadas
 
@@ -40,6 +43,7 @@ Diabetes mellitus.
 - RStudio.
 - Quarto.
 - Microsoft Word.
+- PubMed.
 
 ## Finalidad
 
