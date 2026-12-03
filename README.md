@@ -2,40 +2,55 @@
 
 ## Datos generales
 
-- Universidad: Universidad Privada San Juan Bautista
-- Carrera: Medicina Humana
-- Curso: Sistematización y Métodos Estadísticos
-- Grupo: 11
-- Semestre: 2026-II
+- Universidad: Universidad Privada San Juan Bautista.
+- Carrera: Medicina Humana.
+- Curso: Sistematización y Métodos Estadísticos.
+- Grupo: 11.
+- Semestre: 2026-II.
 
 ## Descripción del proyecto
 
-Este repositorio tiene como finalidad organizar los trabajos de análisis estadístico aplicados a la medicina, utilizando RStudio, Quarto y GitHub.
+Este repositorio tiene como finalidad desarrollar una investigación sobre diabetes mellitus, aplicando los métodos estadísticos aprendidos durante el curso mediante RStudio, Quarto y GitHub.
 
-## Objetivo
+## Tema de investigación
 
-Aplicar los métodos estadísticos aprendidos durante el curso a diferentes problemas de salud.
+Diabetes mellitus.
 
-## Temas de investigación
+## Título de la investigación
 
-- Diabetes mellitus.
-- Cáncer de mama.
+Análisis estadístico de las características clínicas y metabólicas relacionadas con la diabetes mellitus.
+
+## Objetivo general
+
+Analizar las características clínicas y metabólicas de los registros incluidos en la base de datos de diabetes mellitus, mediante la aplicación de métodos estadísticos descriptivos.
+
+## Objetivos específicos
+
+- Identificar las principales variables de la base de datos.
+- Describir los niveles de glucosa, edad e índice de masa corporal.
+- Aplicar medidas de tendencia central y dispersión.
+- Elaborar tablas de frecuencia y gráficos estadísticos.
+- Interpretar los resultados obtenidos mediante RStudio.
 
 ## Estructura del repositorio
 
-- datos: Bases de datos.
-- scripts: Códigos de RStudio.
-- resultados: Resultados estadísticos.
-- graficos: Gráficos y tablas.
-- documentos: Informes y referencias bibliográficas.
+- datos: Base de datos y descripción de variables.
+- scripts: Códigos de análisis estadístico.
+- resultados: Resultados e interpretación estadística.
+- graficos: Gráficos y tablas estadísticas.
+- documentos: Protocolo, informe final y referencias bibliográficas.
 
 ## Herramientas utilizadas
 
-- GitHub
-- RStudio
-- Quarto
-- Excel
-- PubMed
+- GitHub.
+- RStudio.
+- Quarto.
+- Excel.
+- PubMed.
+
+## Fuente de los datos
+
+Repositorio Basic_Stat_Methods del docente Kevin J. Paez.
 
 ## Estado del proyecto
 
