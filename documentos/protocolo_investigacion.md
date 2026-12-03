@@ -6,8 +6,12 @@
 - Facultad: Ciencias de la Salud.
 - Carrera profesional: Medicina Humana.
 - Curso: Sistematización y Métodos Estadísticos.
+- Docente: Dr. Vicente Castro López.
+- Estudiante: Sulca Cancho Rivena.
 - Grupo: 11.
+- Ciclo: V.
 - Semestre académico: 2026-II.
+- Evaluación: PC4 - LRPD 03.
 
 ## 2. Título de la investigación
 
@@ -115,13 +119,11 @@ Estudio observacional, no experimental, de alcance descriptivo y analítico, med
 
 ### 11.3. Fuente de información
 
-Se utilizará la base de datos s04_diabetes.csv, proporcionada por el docente del curso.
+Se utilizará la base de datos s04_diabetes.csv, empleada durante las sesiones del curso de Sistematización y Métodos Estadísticos.
 
-Ubicación dentro del repositorio: data/s04_diabetes.csv.
+[Base de datos utilizada](../data/s04_diabetes.csv)
 
-Fuente original:
-
-https://github.com/KJPaez1/Basic_Stat_Methods/blob/main/data/s04_diabetes.csv
+[Fuente original de la base de datos](https://github.com/KJPaez1/Basic_Stat_Methods/blob/main/data/s04_diabetes.csv)
 
 ### 11.4. Población y muestra
 
@@ -218,11 +220,12 @@ No se interpretarán las asociaciones estadísticas como relaciones de causa y e
 
 - RStudio: procesamiento y análisis estadístico.
 - R: lenguaje de programación estadística.
-- Quarto: elaboración de documentos reproducibles.
+- Posit Cloud: entorno de trabajo en línea.
+- Quarto: elaboración del documento reproducible.
 - GitHub: almacenamiento, organización y control de versiones.
-- Microsoft Word: elaboración del informe académico.
+- Microsoft Word: presentación de la Tabla 1.
 - PubMed: consulta del artículo científico.
-
+  
 ## 15. Consideraciones éticas
 
 La investigación se realizará con fines académicos y utilizará una base de datos secundaria proporcionada por el docente.
@@ -247,4 +250,21 @@ https://pubmed.ncbi.nlm.nih.gov/34299797/
 
 ## 18. Estado de la investigación
 
-Protocolo elaborado. Análisis estadístico y obtención de resultados pendientes.
+El protocolo de investigación fue elaborado y el análisis estadístico fue finalizado.
+
+Se analizaron 768 registros y 11 variables. Para la regresión logística se utilizaron 752 registros completos.
+
+Se realizaron histogramas del IMC y la insulina, un diagrama de caja de glucosa según diabetes mellitus y una tabla de características clínicas y metabólicas.
+
+El modelo final incluyó la glucosa, el índice de masa corporal, el número de embarazos y el indicador de antecedentes familiares de diabetes.
+
+El documento reproducible, los resultados y los gráficos se encuentran incorporados en el repositorio de GitHub.
+
+### Documentos finales
+
+- [Documento Quarto](../scripts/LRPD03_analisis_diabetes.qmd).
+- [Informe HTML](../scripts/LRPD03_analisis_diabetes.html).
+- [Tabla 1 en Word](../resultados/tabla_1_diabetes.docx).
+- [Gráficos estadísticos](../graficos/).
+
+Estado: Análisis estadístico finalizado. Pendiente de presentación.
