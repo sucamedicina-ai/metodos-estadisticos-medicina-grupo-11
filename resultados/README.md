@@ -1,39 +1,63 @@
-# Resultados estadísticos de diabetes mellitus
+Esta carpeta contiene los resultados obtenidos mediante el análisis estadístico de la base de datos de diabetes mellitus en RStudio.
 
-Esta carpeta servirá para almacenar los resultados obtenidos mediante el análisis estadístico de la base de datos de diabetes mellitus en RStudio.
+## Datos generales
 
-## Tema de investigación
-
-Diabetes mellitus.
+- Docente: Dr. Vicente Castro López.
+- Estudiante: Sulca Cancho Rivena.
+- Grupo: 11.
+- Evaluación: PC4 - LRPD 03.
 
 ## Base de datos
 
 - Archivo: s04_diabetes.csv.
-- Fuente: Repositorio del docente.
+- [Base de datos utilizada](../data/s04_diabetes.csv).
+- [Repositorio de referencia](https://github.com/KJPaez1/Basic_Stat_Methods).
 
-## Resultados que se incorporarán
+## Resultados descriptivos
 
-- Tablas de frecuencia.
+- Total de registros: 768.
+- Número de variables: 11.
+- Sin diabetes: 500 registros (65,10 %).
+- Con diabetes: 268 registros (34,90 %).
+
+## Procedimientos estadísticos realizados
+
 - Frecuencias absolutas y relativas.
-- Media, mediana y moda.
+- Media y mediana.
 - Desviación estándar.
-- Distribución de las variables.
-- Resultados del análisis estadístico.
-- Interpretación de los resultados.
+- Rango intercuartílico.
+- Elaboración de tablas y gráficos.
+- Regresión logística univariada y multivariada.
+- Selección del modelo estadístico final.
 
-## Variables de estudio
+## Tabla de resultados
 
-- Edad.
+[Descargar Tabla 1 en formato Word](tabla_1_diabetes.docx)
+
+## Regresión logística
+
+- Registros completos analizados: 752.
+- Método seleccionado: Backward.
+- AIC del modelo final: 714,7176.
+- VIF: entre 1,00 y 1,02.
+
+## Variables del modelo final
+
 - Glucosa.
-- Presión sanguínea.
-- Insulina.
 - Índice de masa corporal.
-- Presencia o ausencia de diabetes mellitus.
+- Número de embarazos.
+- Indicador de antecedentes familiares de diabetes.
+
+## Informe completo de investigación
+
+- [Documento reproducible Quarto](../scripts/LRPD03_analisis_diabetes.qmd).
+- [Informe final HTML](../scripts/LRPD03_analisis_diabetes.html).
+- [Gráficos estadísticos](../graficos/).
 
 ## Finalidad
 
-Describir las características de la población estudiada y explorar la relación entre las variables de estudio y la presencia de diabetes mellitus.
+Presentar los resultados estadísticos obtenidos e identificar las características asociadas con la presencia de diabetes mellitus, sin establecer relaciones de causa y efecto.
 
 ## Estado de la investigación
 
-Pendiente de ejecución del análisis estadístico y obtención de resultados.
+Análisis estadístico finalizado y resultados incorporados al repositorio.
