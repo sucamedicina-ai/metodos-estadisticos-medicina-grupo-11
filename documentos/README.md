@@ -1,6 +1,14 @@
 # Documentos de investigación sobre diabetes mellitus
 
-Esta carpeta contiene los documentos académicos elaborados durante el desarrollo de la investigación sobre diabetes mellitus.
+Esta carpeta contiene los documentos académicos utilizados durante el desarrollo de la investigación.
+
+## Datos generales
+
+- Curso: Sistematización y Métodos Estadísticos.
+- Docente: Dr. Vicente Castro López.
+- Estudiante: Sulca Cancho Rivena.
+- Grupo: 11.
+- Evaluación: PC4 - LRPD 03.
 
 ## Tema de investigación
 
@@ -9,52 +17,40 @@ Análisis estadístico de las características clínicas y metabólicas relacion
 ## Base de datos
 
 - Archivo: s04_diabetes.csv.
-- Ubicación: data/s04_diabetes.csv.
-- Fuente: Repositorio del docente.
+- [Base de datos utilizada](../data/s04_diabetes.csv).
+- [Repositorio de referencia Basic_Stat_Methods](https://github.com/KJPaez1/Basic_Stat_Methods).
 
 ## Documentos de investigación
 
 - [Protocolo de investigación](protocolo_investigacion.md).
 - [Artículo científico de referencia](articulo_cientifico.md).
 - [Video educativo](video_educativo.md).
-- Informe final de investigación (pendiente).
-
-## Contenido del informe final
-
-- Introducción.
-- Planteamiento del problema.
-- Justificación.
-- Objetivo general.
-- Objetivos específicos.
-- Marco teórico.
-- Metodología.
-- Análisis estadístico.
-- Interpretación de los resultados.
-- Discusión.
-- Conclusiones.
-- Referencias bibliográficas.
+- [Documento reproducible Quarto](../scripts/LRPD03_analisis_diabetes.qmd).
+- [Informe final en HTML](../scripts/LRPD03_analisis_diabetes.html).
+- [Tabla 1 en Word](../resultados/tabla_1_diabetes.docx).
+- [Gráficos estadísticos](../graficos/).
 
 ## Artículo científico de PubMed
 
-Título: Predicting Type 2 Diabetes Using Logistic Regression and Machine Learning Approaches.
+**Título:** Predicting Type 2 Diabetes Using Logistic Regression and Machine Learning Approaches.
 
-Autores: Ram D. Joshi y Chandra K. Dhakal.
+**Autores:** Ram D. Joshi y Chandra K. Dhakal.
 
-Año: 2021.
+**Año:** 2021.
 
 [Consultar artículo científico en PubMed](https://pubmed.ncbi.nlm.nih.gov/34299797/)
 
 ## Video educativo sobre diabetes mellitus
 
-Título: ¿Qué es la diabetes tipo 2 y los factores de riesgo?
+**Título:** ¿Qué es la diabetes tipo 2 y los factores de riesgo?
 
-Fuente: Cruz Roja Mexicana.
+**Fuente:** Cruz Roja Mexicana.
 
 [Ver video educativo en YouTube](https://www.youtube.com/watch?v=DX7cUzigxWs)
 
 ## Video de exposición personal
 
-Se incorporará el enlace del video de exposición personal, en el cual se explicará el desarrollo de la investigación, la organización del repositorio en GitHub, el análisis estadístico en RStudio y la interpretación de los resultados obtenidos.
+Se explicará la organización del repositorio, el análisis estadístico realizado en RStudio y la interpretación de los resultados.
 
 Estado: Pendiente de grabación.
 
@@ -62,20 +58,19 @@ Estado: Pendiente de grabación.
 
 - GitHub.
 - RStudio.
-- R.
+- Posit Cloud.
 - Quarto.
 - Microsoft Word.
 - PubMed.
-
-## Finalidad
-
-Organizar y documentar el desarrollo de la investigación sobre diabetes mellitus, aplicando los conocimientos adquiridos durante el curso de Sistematización y Métodos Estadísticos.
 
 ## Estado de la investigación
 
 - Artículo científico: Incorporado.
 - Video educativo: Incorporado.
 - Protocolo de investigación: Elaborado.
-- Análisis estadístico: Pendiente.
-- Informe final: Pendiente.
+- Análisis descriptivo: Finalizado.
+- Regresión logística: Finalizada.
+- Tablas y gráficos: Incorporados.
+- Documento reproducible: Finalizado.
+- Informe HTML: Incorporado.
 - Video de exposición personal: Pendiente.
