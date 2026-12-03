@@ -110,3 +110,25 @@ Repositorio de referencia:
 Análisis estadístico finalizado. Documento reproducible, tablas y gráficos incorporados al repositorio.
 
 Pendiente de revisión final y presentación.
+
+## Investigaciones del Grupo 11
+
+El Grupo 11 presenta las siguientes investigaciones
+desarrolladas durante el curso de Sistematización
+y Métodos Estadísticos.
+
+### Investigación 1: Diabetes mellitus
+
+El análisis estadístico, la documentación y los
+resultados se encuentran en este repositorio.
+
+### Investigación 2: Cáncer de mama
+
+[Consultar investigación de cáncer de mama](https://github.com/Medicina-Grupo11-UPSJB/Investigacion-Cancer-Mama)
+
+Ambas investigaciones incluyen evidencia científica,
+bases de datos, protocolos, análisis estadísticos,
+tablas, gráficos y documentos reproducibles.
+
+Universidad Privada San Juan Bautista.
+Medicina Humana - Grupo 11 - 2026-II.
