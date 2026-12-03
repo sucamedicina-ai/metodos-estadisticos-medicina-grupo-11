@@ -1,0 +1,508 @@
+---
+title: "Análisis estadístico de diabetes mellitus"
+author: "Sulca Cancho Rivena"
+lang: es
+format:
+  html:
+    theme: flatly
+    toc: true
+    number-sections: true
+    embed-resources: true
+editor: visual
+---
+
+# Introducción
+
+La diabetes mellitus es una enfermedad metabólica caracterizada por el aumento de los niveles de glucosa en la sangre. Su estudio permite conocer diferentes características clínicas y metabólicas relacionadas con esta enfermedad.
+
+En el presente trabajo se utilizará la base de datos proporcionada por el docente, aplicando los métodos estadísticos desarrollados durante las sesiones de clase.
+
+Se realizará la importación, inspección y preparación de los datos, el análisis descriptivo e inferencial, la elaboración de tablas y gráficos y el ajuste de un modelo de regresión logística. Todo el procedimiento será documentado mediante RStudio, Quarto y GitHub.
+
+# Sustento científico
+
+Para el desarrollo de esta investigación se seleccionó el artículo científico titulado "Predicting Type 2 Diabetes Using Logistic Regression and Machine Learning Approaches", publicado por Ram D. Joshi y Chandra K. Dhakal en el año 2021.
+
+En este estudio, los autores utilizaron la regresión logística y árboles de decisión para analizar los factores relacionados con la diabetes mellitus tipo 2. Identificaron cinco variables importantes: los niveles de glucosa, el número de embarazos, el índice de masa corporal, los antecedentes familiares de diabetes y la edad.
+
+Este artículo se relaciona con nuestra investigación porque la base de datos proporcionada por el docente contiene estas variables. Por ello, servirá como sustento científico para orientar nuestro análisis estadístico y comparar posteriormente los resultados obtenidos.
+
+## Información del artículo científico
+
+- Autores: Ram D. Joshi y Chandra K. Dhakal.
+- Año de publicación: 2021.
+- Revista: International Journal of Environmental Research and Public Health.
+- PMID: 34299797.
+- DOI: 10.3390/ijerph18147346.
+
+[Consultar artículo científico en PubMed](https://pubmed.ncbi.nlm.nih.gov/34299797/)
+
+[Acceder al artículo completo](https://pmc.ncbi.nlm.nih.gov/articles/PMC8306487/)
+
+# Video educativo
+
+## Diabetes mellitus tipo 2 y factores de riesgo
+
+Como complemento de la investigación, se seleccionó un video educativo de la Cruz Roja Mexicana relacionado con la diabetes mellitus tipo 2 y sus factores de riesgo.
+
+Este recurso permite complementar la información del artículo científico y facilitar la comprensión del tema de investigación desde una perspectiva clínica y preventiva.
+
+**Fuente:** Cruz Roja Mexicana.
+
+**Plataforma:** YouTube.
+
+[Ver video educativo sobre diabetes mellitus tipo 2](https://www.youtube.com/watch?v=DX7cUzigxWs)
+
+# Planteamiento del problema
+
+La diabetes mellitus está relacionada con diferentes características clínicas y metabólicas que pueden estudiarse mediante el análisis estadístico. Variables como la glucosa, la edad, el índice de masa corporal, el número de embarazos y los antecedentes familiares permiten explorar los factores asociados con esta enfermedad.
+
+La base de datos proporcionada por el docente contiene información que permite describir estas características y realizar comparaciones entre los registros con y sin diabetes mellitus. Para ello, es necesario revisar la calidad de los datos, identificar los valores faltantes y aplicar los métodos estadísticos desarrollados durante el curso.
+
+Mediante el análisis descriptivo y la regresión logística se buscará identificar las variables asociadas con el estado de diabetes, utilizando RStudio y documentando todo el procedimiento en Quarto y GitHub.
+
+## Pregunta de investigación
+
+¿Qué características clínicas y metabólicas se encuentran asociadas con el estado de diabetes mellitus en la base de datos proporcionada por el docente?
+
+# Justificación
+
+La presente investigación es importante porque permitirá conocer las características clínicas y metabólicas relacionadas con la diabetes mellitus mediante el análisis de la base de datos proporcionada por el docente. El estudio de variables como la glucosa, la edad y el índice de masa corporal permitirá comprender mejor su asociación con esta enfermedad.
+
+Desde el punto de vista académico, este trabajo permitirá aplicar los conocimientos adquiridos durante el curso de Sistematización y Métodos Estadísticos, utilizando procedimientos de inspección y preparación de datos, estadística descriptiva, análisis inferencial y regresión logística.
+
+Asimismo, el uso de RStudio, Quarto y GitHub permitirá organizar y documentar cada procedimiento realizado, facilitando la revisión y reproducción del análisis estadístico. De esta manera, los resultados estarán respaldados por la base de datos original y los códigos utilizados durante la investigación.
+
+# Objetivos
+
+## Objetivo general
+
+Analizar las características clínicas y metabólicas relacionadas con la diabetes mellitus mediante la aplicación de métodos estadísticos descriptivos e inferenciales, utilizando la base de datos proporcionada por el docente.
+
+## Objetivos específicos
+
+- Identificar y clasificar las variables de la base de datos de diabetes mellitus.
+
+- Inspeccionar y preparar los datos, identificando los valores faltantes y posibles inconsistencias.
+
+- Calcular frecuencias, porcentajes, medidas de tendencia central y medidas de dispersión.
+
+- Comparar las características clínicas y metabólicas de los registros con y sin diabetes mellitus.
+
+- Elaborar tablas y gráficos estadísticos que faciliten la interpretación de los resultados.
+
+- Aplicar la regresión logística binaria para evaluar las variables asociadas con el estado de diabetes mellitus.
+
+- Evaluar el ajuste y la colinealidad de los modelos estadísticos para seleccionar el modelo final.
+
+- Documentar el proceso de análisis estadístico mediante Quarto y GitHub, garantizando su reproducibilidad.
+
+# Metodología
+
+## Enfoque y diseño de investigación
+
+La investigación presenta un enfoque cuantitativo, de diseño no experimental y de alcance descriptivo y analítico, debido a que se utilizará una base de datos existente sin intervenir directamente en los participantes.
+
+## Base de datos
+
+Se utilizará el archivo s04_diabetes.csv, proporcionado por el docente en su repositorio Basic_Stat_Methods.
+
+La base de datos contiene 768 registros y 11 variables, según el documento de estadística descriptiva del docente. Estas cantidades serán verificadas durante la importación de los datos en RStudio.
+
+[Consultar base de datos original](https://github.com/KJPaez1/Basic_Stat_Methods/blob/main/data/s04_diabetes.csv)
+
+## Variables de estudio
+
+La variable dependiente será el estado de diabetes mellitus registrado en la base de datos.
+
+Las principales variables independientes serán:
+
+- Glucosa.
+- Índice de masa corporal.
+- Edad.
+- Número de embarazos.
+- Indicador de antecedentes familiares de diabetes.
+
+También se describirán las demás variables disponibles en la base de datos.
+
+## Procedimiento estadístico
+
+El análisis se realizará siguiendo los procedimientos desarrollados durante las sesiones de clase:
+
+1.  Instalación y carga de los paquetes necesarios.
+2.  Importación de la base de datos.
+3.  Inspección de la estructura y revisión de valores faltantes.
+4.  Preparación y clasificación de las variables.
+5.  Análisis descriptivo de variables categóricas y numéricas.
+6.  Elaboración de histogramas y gráficos estadísticos.
+7.  Elaboración y exportación de la Tabla 1.
+8.  Análisis de regresión logística no ajustado y ajustado.
+9.  Comparación de modelos mediante el criterio AIC.
+10. Evaluación de la colinealidad.
+11. Selección e interpretación del modelo final.
+
+Se utilizará un nivel de significancia estadística de 0.05 y se reportarán los odds ratios con sus respectivos intervalos de confianza del 95 % y valores p.
+
+## Herramientas utilizadas
+
+- RStudio: ejecución del análisis estadístico.
+- Quarto: elaboración del documento reproducible.
+- Posit Cloud: entorno de trabajo en línea.
+- GitHub: almacenamiento y organización de los archivos.
+- PubMed: consulta del artículo científico.
+
+## Consideraciones éticas
+
+El trabajo se realizará con fines académicos, respetando la información original y la autoría de los materiales proporcionados por el docente. Los resultados serán reportados de acuerdo con los valores obtenidos en RStudio, sin inventar ni alterar la información.
+
+# Instalación y carga de paquetes
+
+Para realizar el análisis estadístico se utilizarán los paquetes empleados durante las sesiones de clase, los cuales permitirán importar, organizar y analizar los datos, elaborar tablas y gráficos, exportar resultados y evaluar los modelos estadísticos.
+
+## Carga de paquetes
+
+```{r}
+library(here)
+library(rio)
+```
+
+# Importación de la base de datos
+
+Se utilizará la función import() del paquete rio para importar la base de datos de diabetes mellitus proporcionada por el docente.
+
+```{r}
+data_diabetes = import(here("data", "s04_diabetes.csv"))
+```
+
+## Verificación de la base de datos
+
+```{r}
+dim(data_diabetes)
+```
+
+**Interpretación:**
+
+La base de datos contiene 768 observaciones y 11 variables.
+
+# Inspección y preparación de los datos
+
+## Estructura de la base de datos
+
+Antes de iniciar el análisis estadístico, se revisará la estructura de la base de datos para identificar las variables numéricas y categóricas, siguiendo el procedimiento desarrollado por el docente.
+
+```{r}
+str(data_diabetes)
+```
+
+## Clasificación de las variables
+
+Mediante la función str() se identificaron 768 observaciones y 11 variables, de las cuales 8 son cuantitativas y 3 son cualitativas.
+
+### Variables cuantitativas
+
+- Embarazos.
+- Glucosa.
+- Presión sanguínea.
+- Grosor del pliegue cutáneo del tríceps.
+- Insulina.
+- Índice de masa corporal.
+- Indicador de antecedentes familiares de diabetes.
+- Edad.
+
+### Variables cualitativas
+
+- Diabetes: variable nominal dicotómica.
+- Grupo de edad: variable ordinal.
+- Categoría de insulina: variable ordinal.
+
+La variable Diabetes será considerada como la variable dependiente para el análisis de regresión logística.
+
+## Identificación de valores faltantes
+
+```{r}
+colSums(is.na(data_diabetes))
+```
+
+**Interpretación:**
+
+La insulina y su categoría presentan 374 valores faltantes (48,70 %), el pliegue cutáneo del tríceps presenta 227, la presión sanguínea 35 y el IMC 11. La variable Diabetes no presenta datos faltantes. Se conservará la base original.
+
+# Análisis estadístico descriptivo
+
+## Frecuencia y porcentaje de diabetes mellitus
+
+```{r}
+table(data_diabetes$Diabetes, useNA = "ifany")
+round(prop.table(table(data_diabetes$Diabetes)) * 100, 2)
+```
+
+**Interpretación:**
+
+De los 768 registros analizados, 500 (65,10 %) corresponden a la categoría sin diabetes y 268 (34,90 %) a la categoría con diabetes.
+
+## Medidas estadísticas descriptivas
+
+```{r}
+summary(data_diabetes$Glucosa)
+summary(data_diabetes$imc)
+summary(data_diabetes$Edad)
+
+mean(data_diabetes$imc, na.rm = TRUE)
+sd(data_diabetes$imc, na.rm = TRUE)
+median(data_diabetes$imc, na.rm = TRUE)
+IQR(data_diabetes$imc, na.rm = TRUE)
+```
+
+**Interpretación:**
+
+El IMC promedio fue de 32,46 kg/m², con una desviación estándar de 6,92 kg/m², una mediana de 32,3 kg/m² y un rango intercuartílico de 9,1 kg/m². La edad promedio fue de 33,24 años.
+
+# Gráficos estadísticos
+
+## Distribución del IMC y la insulina
+
+```{r}
+par(mfrow = c(1, 2))
+
+hist(data_diabetes$imc,
+     main = "Distribución del IMC",
+     xlab = "IMC",
+     col = "skyblue")
+
+hist(data_diabetes$insulina,
+     main = "Distribución de insulina",
+     xlab = "Insulina",
+     col = "lightgreen")
+
+par(mfrow = c(1, 1))
+```
+
+**Interpretación:**
+
+Los histogramas permiten evaluar la distribución del IMC y de la insulina para determinar qué medidas estadísticas son más adecuadas para resumir estas variables.
+
+## Comparación de glucosa según diabetes mellitus
+
+```{r}
+boxplot(Glucosa ~ Diabetes,
+        data = data_diabetes,
+        main = "Glucosa según diabetes",
+        xlab = "Diabetes",
+        ylab = "Glucosa",
+        col = c("skyblue", "salmon"))
+```
+
+**Interpretación:**
+
+El diagrama de caja permite comparar la mediana y la dispersión de los niveles de glucosa entre los grupos con y sin diabetes mellitus. Esta comparación complementa el resultado del modelo de regresión logística, que mostró una asociación positiva entre la glucosa y la diabetes.
+
+# Tabla 1. Características clínicas y metabólicas según diabetes mellitus
+
+```{r}
+gtsummary::theme_gtsummary_language(language = "es")
+
+tabla_1 <- gtsummary::tbl_summary(
+  data_diabetes,
+  by = Diabetes,
+  include = c(Edad, grupo_edad, imc, Embarazos,
+              insulina_cat, Glucosa),
+  label = list(
+    Edad ~ "Edad",
+    grupo_edad ~ "Grupo etario",
+    imc ~ "Índice de masa corporal",
+    Embarazos ~ "Número de embarazos",
+    insulina_cat ~ "Nivel de insulina",
+    Glucosa ~ "Glucosa"
+  )
+) |>
+  gtsummary::add_overall()
+
+tabla_1
+```
+
+**Interpretación:**
+
+La Tabla 1 muestra las características clínicas y metabólicas de los 768 registros, distribuidos en 500 sin diabetes y 268 con diabetes.
+
+El grupo con diabetes presentó una mayor mediana de edad (36 frente a 27 años), de IMC (34 frente a 30 kg/m²) y de glucosa (140 frente a 107 mg/dL).
+
+Asimismo, entre los registros con información disponible de insulina, el 61 % del grupo con diabetes presentó niveles altos, frente al 28 % del grupo sin diabetes. Este resultado debe interpretarse con cautela debido a los 374 valores faltantes de insulina.
+
+Estos hallazgos muestran diferencias descriptivas entre ambos grupos.
+
+## Exportación de la Tabla 1
+
+```{r}
+tabla_1_flex <- gtsummary::as_flex_table(tabla_1)
+
+flextable::save_as_docx(
+  tabla_1_flex,
+  path = here("resultados", "tabla_1_diabetes.docx")
+)
+```
+
+# Regresión logística
+
+## Preparación de las variables
+
+```{r}
+datos_modelo <- data_diabetes[, c(
+  "Diabetes", "Glucosa", "imc", "Edad",
+  "Embarazos", "DiabetesPedigreeFunction"
+)]
+
+datos_modelo$Diabetes <- relevel(
+  as.factor(datos_modelo$Diabetes), ref = "No"
+)
+
+datos_modelo <- na.omit(datos_modelo)
+nrow(datos_modelo)
+```
+
+**Interpretación:**
+
+Para la regresión logística se utilizaron 752 registros completos de los 768 originales. Se excluyeron 16 registros con valores faltantes en las variables seleccionadas y se estableció la categoría "No" como referencia de la variable Diabetes.
+
+## Análisis univariado
+
+```{r}
+tabla_univ <- gtsummary::tbl_uvregression(
+  datos_modelo,
+  y = Diabetes,
+  method = glm,
+  method.args = list(family = binomial),
+  exponentiate = TRUE,
+  conf.level = 0.95
+)
+
+tabla_univ
+```
+
+**Interpretación:**
+
+En el análisis univariado, las cinco variables presentaron una asociación estadísticamente significativa con la diabetes mellitus (p \< 0,001).
+
+- Glucosa: OR = 1,04.
+- IMC: OR = 1,11.
+- Edad: OR = 1,04.
+- Número de embarazos: OR = 1,14.
+- Indicador de antecedentes familiares: OR = 3,05.
+
+Estos resultados muestran que el incremento de cada variable se asocia con mayores odds de diabetes, sin ajustar por las demás variables. Posteriormente, se realizó el análisis multivariado para evaluar estas asociaciones de manera conjunta.
+
+## Análisis multivariado
+
+Para la regresión logística se utilizaron 752 registros completos de los 768 originales.
+
+```{r}
+var_modelo <- glm(
+  Diabetes ~ Glucosa + imc + Edad +
+    Embarazos + DiabetesPedigreeFunction,
+  data = datos_modelo,
+  family = binomial(link = "logit")
+)
+
+summary(var_modelo)
+```
+
+**Interpretación:**
+
+El modelo inicial de regresión logística incluyó cinco variables independientes y presentó un AIC de 715,24.
+
+La glucosa, el IMC, el número de embarazos y el indicador de antecedentes familiares mostraron asociaciones estadísticamente significativas con la diabetes mellitus. Sin embargo, la edad dejó de presentar significancia estadística después del ajuste por las demás variables.
+
+Por ello, se procedió a realizar la selección de variables para obtener un modelo más parsimonioso.
+
+## Selección de variables y comparación del AIC
+
+```{r}
+multi_backward <- step(
+  var_modelo, direction = "backward", trace = FALSE
+)
+
+multi_forward <- step(
+  update(var_modelo, . ~ 1),
+  scope = formula(var_modelo),
+  direction = "forward", trace = FALSE
+)
+
+multi_stepwise <- step(
+  var_modelo, direction = "both", trace = FALSE
+)
+
+AIC(var_modelo, multi_backward,
+    multi_forward, multi_stepwise)
+```
+
+**Interpretación:**
+
+Los métodos Backward, Forward y Stepwise obtuvieron un AIC de 714,7176, ligeramente inferior al AIC del modelo inicial (715,2412). Se seleccionó el modelo Backward por conservar menos variables con un AIC menor. La edad quedó excluida del modelo final.
+
+Los tres métodos de selección obtuvieron un AIC de 714,7176. Se seleccionó el modelo Backward por presentar un menor AIC que el modelo inicial.
+
+## Evaluación de colinealidad
+
+```{r}
+modelo_final <- multi_backward
+
+formula(modelo_final)
+
+performance::check_collinearity(modelo_final, ci = NULL)
+```
+
+**Interpretación:**
+
+Los valores de VIF estuvieron entre 1,00 y 1,02, lo que indica una baja colinealidad entre las variables independientes del modelo final.
+
+## Tabla de regresión logística ajustada
+
+```{r}
+tabla_multi <- gtsummary::tbl_regression(
+  modelo_final,
+  exponentiate = TRUE,
+  conf.level = 0.95
+)
+
+tabla_multi
+```
+
+**Interpretación:**
+
+Después del ajuste, la glucosa (OR = 1,037), el IMC (OR = 1,090), el número de embarazos (OR = 1,146) y el indicador de antecedentes familiares (OR = 2,533) mantuvieron una asociación estadísticamente significativa con la diabetes mellitus (p \< 0,05).
+
+## Comparación de resultados no ajustados y ajustados
+
+```{r}
+gtsummary::tbl_merge(
+  tbls = list(tabla_univ, tabla_multi),
+  tab_spanner = c("**No ajustado**", "**Ajustado**")
+)
+```
+
+**Interpretación:**
+
+Al comparar los resultados no ajustados y ajustados, se observa que la glucosa, el IMC, el número de embarazos y el indicador de antecedentes familiares mantuvieron una asociación estadísticamente significativa con la diabetes mellitus.
+
+El OR del indicador de antecedentes familiares disminuyó de 3,05 a 2,533 después del ajuste. Por otro lado, la edad presentó una asociación significativa en el análisis univariado, pero no fue conservada en el modelo final.
+
+# Discusión
+
+Los resultados obtenidos coinciden parcialmente con el estudio de Joshi y Dhakal (2021), quienes identificaron la glucosa, el índice de masa corporal, el número de embarazos, los antecedentes familiares y la edad como variables relevantes para el estudio de la diabetes mellitus tipo 2.
+
+En nuestra investigación, el modelo final conservó cuatro de estas variables, excluyendo la edad durante el proceso de selección. Una limitación del análisis fue la presencia de valores faltantes, por lo que la regresión logística se realizó con 752 registros completos.
+
+# Conclusiones
+
+El análisis descriptivo de los 768 registros mostró que el 34,90 % correspondía a personas clasificadas con diabetes mellitus y el 65,10 % sin diabetes.
+
+El modelo de regresión logística final presentó un AIC de 714,7176 y valores de VIF entre 1,00 y 1,02, sin problemas importantes de multicolinealidad.
+
+La glucosa, el índice de masa corporal, el número de embarazos y el indicador de antecedentes familiares presentaron asociaciones estadísticamente significativas con la diabetes mellitus en el modelo final.
+
+# Referencias bibliográficas
+
+1.  Joshi RD, Dhakal CK. Predicting Type 2 Diabetes Using Logistic Regression and Machine Learning Approaches. Int J Environ Res Public Health. 2021;18(14):7346. Disponible en: https://pubmed.ncbi.nlm.nih.gov/34299797/
+
+2.  Paez KJ. Basic Statistical Methods. Material académico del curso. Disponible en: https://github.com/KJPaez1/Basic_Stat_Methods
+
+3.  Cruz Roja Mexicana. Video educativo sobre diabetes mellitus tipo 2 y factores de riesgo. YouTube. Disponible en: https://www.youtube.com/watch?v=DX7cUzigxWs
