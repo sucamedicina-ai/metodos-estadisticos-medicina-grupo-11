@@ -34,12 +34,11 @@ Analizar las características clínicas y metabólicas de los registros incluido
 
 ## Estructura del repositorio
 
-- datos: Base de datos y descripción de variables.
+- data: Base de datos y descripción de variables.
 - scripts: Códigos de análisis estadístico.
 - resultados: Resultados e interpretación estadística.
 - graficos: Gráficos y tablas estadísticas.
-- documentos: Protocolo, informe final y referencias bibliográficas.
-
+- documentos: Protocolo de investigación, informe final, artículo científico de PubMed y video de exposición.
 ## Herramientas utilizadas
 
 - GitHub.
