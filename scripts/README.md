@@ -1,56 +1,72 @@
 # Scripts de análisis estadístico de diabetes mellitus
 
-Esta carpeta contiene el código de programación que servirá como guía para realizar el análisis estadístico de la investigación sobre diabetes mellitus.
+Esta carpeta contiene los códigos de referencia y el documento reproducible desarrollado para la investigación sobre diabetes mellitus.
 
-## Tema de investigación
+## Datos generales
 
-Diabetes mellitus.
+- Curso: Sistematización y Métodos Estadísticos.
+- Docente: Dr. Vicente Castro López.
+- Estudiante: Sulca Cancho Rivena.
+- Grupo: 11.
+- Evaluación: PC4 - LRPD 03.
 
 ## Base de datos
 
 - Archivo: s04_diabetes.csv.
-- Ubicación: data/s04_diabetes.csv.
-- Fuente: Repositorio del docente.
+- Ubicación: [Base de datos](../data/s04_diabetes.csv).
+- Registros: 768.
+- Variables: 11.
 
 ## Script de referencia
 
-- Archivo: 04_est_descript_resumen.qmd.
+- Archivo: [04_est_descript_resumen.qmd](04_est_descript_resumen.qmd).
 - Autor original: Kevin J. Paez.
 - Formato: Quarto (.qmd).
 
-## Variables de estudio
+## Documento reproducible elaborado
 
-- Edad.
-- Glucosa.
-- Presión sanguínea.
-- Insulina.
-- Índice de masa corporal.
-- Presencia o ausencia de diabetes mellitus.
+- [Análisis estadístico en Quarto](LRPD03_analisis_diabetes.qmd).
+- [Informe final en HTML](LRPD03_analisis_diabetes.html).
 
-## Procedimientos estadísticos
+## Procedimientos estadísticos realizados
 
 - Importación de la base de datos.
-- Revisión de las variables.
+- Inspección y clasificación de variables.
 - Identificación de valores faltantes.
-- Estadística descriptiva.
-- Tablas de frecuencia.
-- Media y mediana.
-- Desviación estándar.
-- Rango intercuartílico.
+- Cálculo de frecuencias y porcentajes.
+- Medidas de tendencia central y dispersión.
 - Elaboración de gráficos estadísticos.
+- Elaboración y exportación de la Tabla 1.
+- Regresión logística univariada y multivariada.
+- Selección de variables mediante Backward, Forward y Stepwise.
+- Comparación de modelos mediante el criterio AIC.
+- Evaluación de colinealidad.
+- Interpretación del modelo final.
 
-## Objetivo
+## Resultados del modelo final
 
-Describir las características clínicas y metabólicas de la población estudiada mediante la aplicación de métodos estadísticos descriptivos.
+Para la regresión logística se utilizaron 752 registros completos.
 
-## Herramientas
+El modelo seleccionado presentó un AIC de 714,7176 e incluyó las siguientes variables:
+
+- Glucosa.
+- Índice de masa corporal.
+- Número de embarazos.
+- Indicador de antecedentes familiares de diabetes.
+
+## Herramientas utilizadas
 
 - RStudio.
+- Posit Cloud.
 - Quarto.
 - GitHub.
 
 ## Fuente de referencia
 
-Repositorio Basic_Stat_Methods del docente Kevin J. Paez.
+[Repositorio Basic_Stat_Methods](https://github.com/KJPaez1/Basic_Stat_Methods)
 
-Se conservará la autoría del código original del docente y se utilizará como referencia para desarrollar el análisis estadístico de diabetes mellitus.
+Se conserva la autoría del código original utilizado como referencia. El análisis estadístico se desarrolló aplicando los procedimientos estudiados durante las sesiones de clase.
+
+## Estado
+
+Análisis estadístico finalizado y documento reproducible incorporado al repositorio.
