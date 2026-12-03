@@ -1,21 +1,19 @@
-# Bases de datos
+# Base de datos de diabetes mellitus
 
-Esta carpeta permite organizar las bases de datos para el análisis estadístico aplicado a Medicina Humana.
+Esta carpeta contiene la base de datos que se utilizará para la investigación sobre diabetes mellitus, aplicando los métodos estadísticos aprendidos durante el curso.
 
-## Formatos de archivos
+## Formato del archivo
 
-- Excel (.xlsx)
 - CSV (.csv)
 
-## Temas de investigación
+## Tema de investigación
 
-- Diabetes mellitus.
-- Cáncer de mama.
+Diabetes mellitus.
 
-## Base de datos de diabetes mellitus
+## Características de la base de datos
 
 - Archivo: s04_diabetes.csv
-- Fuente: Repositorio del curso.
+- Fuente: Repositorio del docente.
 - Número de registros: 768.
 - Número de variables: 11.
 
@@ -28,26 +26,21 @@ Esta carpeta permite organizar las bases de datos para el análisis estadístico
 - Índice de masa corporal.
 - Presencia o ausencia de diabetes.
 
+## Finalidad de la base de datos
+
+Analizar las características de los registros y explorar la relación entre las variables de estudio y la presencia de diabetes mellitus.
+
+## Herramientas de análisis
+
+- RStudio.
+- Quarto.
+- Excel.
+- GitHub.
+
+## Fuente de información
+
 [Consultar la base de datos original](https://github.com/KJPaez1/Basic_Stat_Methods/blob/main/data/s04_diabetes.csv)
 
-Se utilizarán los archivos proporcionados por el docente que estén autorizados para compartir.
-## Base de datos de cáncer de mama
+## Consideraciones éticas
 
-- Archivo: s05_pac_cancer_mama.csv
-- Fuente: Repositorio del curso.
-- Número de registros: 755.
-- Número de variables: 19.
-
-### Variables de estudio
-
-- Edad.
-- Estadio del cáncer.
-- Tamaño del tumor.
-- Grado de diferenciación.
-- Receptores hormonales.
-- Ganglios regionales positivos.
-- Meses de supervivencia.
-- Hemoglobina.
-- Albúmina.
-
-[Consultar la base de datos original](https://github.com/KJPaez1/Basic_Stat_Methods/blob/main/data/s05_pac_cancer_mama.csv)
+Se utilizará la base de datos proporcionada por el docente con fines académicos, respetando la confidencialidad de la información y las autorizaciones correspondientes.
