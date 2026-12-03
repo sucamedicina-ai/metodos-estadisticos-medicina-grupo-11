@@ -1,19 +1,39 @@
-# Resultados estadísticos
+# Resultados estadísticos de diabetes mellitus
 
-Esta carpeta servirá para guardar los resultados obtenidos mediante el análisis estadístico de las bases de datos en RStudio.
+Esta carpeta servirá para almacenar los resultados obtenidos mediante el análisis estadístico de la base de datos de diabetes mellitus en RStudio.
 
-## Temas de investigación
+## Tema de investigación
 
-- Diabetes mellitus.
-- Cáncer de mama.
+Diabetes mellitus.
+
+## Base de datos
+
+- Archivo: s04_diabetes.csv.
+- Fuente: Repositorio del docente.
 
 ## Resultados que se incorporarán
 
 - Tablas de frecuencia.
-- Medidas de tendencia central.
-- Medidas de dispersión.
-- Interpretación de los resultados estadísticos.
+- Frecuencias absolutas y relativas.
+- Media, mediana y moda.
+- Desviación estándar.
+- Distribución de las variables.
+- Resultados del análisis estadístico.
+- Interpretación de los resultados.
 
-## Estado
+## Variables de estudio
 
-Pendiente de realizar el análisis estadístico en RStudio.
+- Edad.
+- Glucosa.
+- Presión sanguínea.
+- Insulina.
+- Índice de masa corporal.
+- Presencia o ausencia de diabetes mellitus.
+
+## Finalidad
+
+Describir las características de la población estudiada y explorar la relación entre las variables de estudio y la presencia de diabetes mellitus.
+
+## Estado de la investigación
+
+Pendiente de ejecución del análisis estadístico y obtención de resultados.
